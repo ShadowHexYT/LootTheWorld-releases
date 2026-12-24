@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "loottheworld",
+  "name": "Loot the World",
+  "type": "app",
+  "author": "Hunter",
+  "description": "Great heists, lost treasure and unsolved mysteries: 211 case files, a world map with 226,000 shipwrecks, and treasure hunts you can join.",
+  "asset": "_x64-setup.exe",
+  "installArgs": [
+    "/S"
+  ],
+  "detectName": "Loot the World",
+  "icon": "icon.png",
+  "category": "Apps"
+}
