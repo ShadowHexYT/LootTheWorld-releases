@@ -1,0 +1,26 @@
+# Loot the World
+
+Great heists, lost treasure and unsolved mysteries, one case file at a time.
+
+**Download:** grab `LootTheWorld_x.y.z_x64-setup.exe` (Windows) from the
+[latest release](https://github.com/ShadowHexYT/LootTheWorld-releases/releases/latest).
+Loot the World updates itself. It's also listed in FrozenKingdom and OneStop.
+
+## What it does
+
+- **World map:** every case on a globe, about 226,000 real shipwrecks, and a slider that plays from 3000 BC to today
+- **Case files:** heists, treasure, great escapes, cons and fakes, spy jobs, outlaws and pirates, war loot, lost tombs and
+  cities, the vanished, and the world's most wanted objects
+- **Hunts you can join:** real treasure hunts, digs and unsolved codes, with how to take part
+- **Still out there:** what nobody has found, with the rewards still on offer
+- **Biggest scores:** ranked in today's money
+
+Everything works offline except source links and update checks. Amounts are estimates, and every case lists its sources.
+Shipwreck positions are for looking at, not for navigation. Many wrecks are protected or are graves.
+
+## Credits
+
+Photos come from Wikimedia Commons, each with its author and license in the app. The base map is Natural Earth.
+Shipwreck records come from 30 public sources, including the UK Hydrographic Office (contains public sector information
+licensed under the Open Government Licence v3.0), NOAA, Historic Environment Scotland, the Swedish National Heritage
+Board, Wikidata and Wikipedia contributors (CC BY-SA 4.0). Settings, About the data, lists them all.
