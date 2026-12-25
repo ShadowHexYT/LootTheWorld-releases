@@ -11,7 +11,8 @@ Loot the World updates itself. It's also listed in FrozenKingdom and OneStop.
 - **World map:** every case on a globe, about 226,000 real shipwrecks, and a slider that plays from 3000 BC to today
 - **Case files:** heists, treasure, great escapes, cons and fakes, spy jobs, outlaws and pirates, war loot, lost tombs and
   cities, the vanished, and the world's most wanted objects
-- **Blueprints:** eleven jobs drawn as the crew might have planned them, with the route to step through or play
+- **Blueprints:** all 50 heists and 20 other cases drawn as the crew might have planned them, to step through or play
+- **The loot:** what was taken, lost or found, piece by piece, with pictures and what became of it
 - **Getaways and loot trails:** how they got away and where it all went
 - **Crew board:** people and gangs linked across cases
 - **Hunts you can join:** real treasure hunts, digs and unsolved codes, with how to take part
