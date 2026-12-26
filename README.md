@@ -11,15 +11,20 @@ Loot the World updates itself. It's also listed in FrozenKingdom and OneStop.
 - **World map:** every case on a globe, about 226,000 real shipwrecks, and a slider that plays from 3000 BC to today
 - **Case files:** heists, treasure, great escapes, cons and fakes, spy jobs, outlaws and pirates, war loot, lost tombs and
   cities, the vanished, and the world's most wanted objects
-- **Blueprints:** all 50 heists and 20 other cases drawn as the crew might have planned them, to step through or play
+- **Blueprints:** all 50 heists and 29 other cases drawn as the crew might have planned them, to step through or play
 - **The loot:** what was taken, lost or found, piece by piece, with pictures and what became of it
 - **Getaways and loot trails:** how they got away and where it all went
+- **Watch and listen:** a case as a short film, or read aloud by your PC's own voice
+- **Theories:** the ideas about unsolved cases side by side, with the evidence for and against
+- **How they beat it:** the history of tunnels, vaults, alarms and disguises
+- **Inside the wrecks:** how deep the famous wrecks lie, true to scale
+- **Collections and case updates:** sets to read in order, and news about the cases
 - **Crew board:** people and gangs linked across cases
 - **Hunts you can join:** real treasure hunts, digs and unsolved codes, with how to take part
 - **Still out there:** what nobody has found, with the rewards still on offer
 - **On this day, Near me and Records:** today's date, your own area, and jobs compared side by side
 
-Everything works offline except source links and update checks. Amounts are estimates, and every case lists its sources.
+Everything works offline except source links, case updates and update checks. Amounts are estimates, and every case lists its sources.
 Shipwreck positions are for looking at, not for navigation. Many wrecks are protected or are graves.
 
 ## Credits
